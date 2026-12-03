@@ -32,7 +32,7 @@ O personagem foi pensado com a silhueta mais redonda, com os traços mais defini
 |Item|Pedido|
 |---|---|
 |Tamanho|256x256|
-|FPS|24|
+|FPS|12|
 |Formato|SpriteSheet|
 |Nomes|Ação_01.png|
 

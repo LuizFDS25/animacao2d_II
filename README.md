@@ -27,19 +27,38 @@ O personagem foi pensado com a silhueta mais redonda, com os traços mais defini
 |Damage|10|Não|Contorce com dor para frente mudando de expressão facial| 
 |Die|16|Não|O corpo do personagem some como explosão de fumaça, o capacete cai no chão enquanto as estrelas dos olhos somem|
 
-## GIFs das Animações 
+## GIFs das Animações
 
-<img src="./gifs/Estrelinha_Die.gif" width="600">
-
-<img src="./gifs/Estrelinha_Damage.gif" width="600">
-
-<img src="./gifs/Estrelinha_Jump.gif" width="600">
-
-<img src="./gifs/Estrelinha_Idle.gif" width="600">
-
-<img src="./gifs/Estrelinha_Fall.gif" width="600">
-
-<img src="./gifs/Estrelinha_Walk.gif" width="600">
+<table>
+  <tr>
+    <td align="center">
+      <img src="./gifs/Estrelinha_walk_GIF.gif" width="300">
+    </td>
+    <td align="center">
+      <img src="./gifs/Estrelinha_Jump_GIF.gif" width="300">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./gifs/Estrelinha_Idle1_GIF.gif" width="300">
+    </td>
+    <td align="center">
+      <img src="./gifs/Estrelinha_Idle2_GIF.gif" width="300">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./gifs/Estrelinha_Attack_GIF.gif" width="300">
+    </td>
+    <td align="center">
+      <img src="./gifs/Estrelinha_Damage_GIF.gif" width="300">
+    </td>
+  </tr>
+  <td align="center">
+      <img src="./gifs/Estrelinha_Die_GIF.gif" width="300">
+    </td>
+  </tr>
+</table>
 
 ## Requisitos Técnicos
 

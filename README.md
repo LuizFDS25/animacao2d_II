@@ -19,11 +19,11 @@ O personagem foi pensado com a silhueta mais redonda, com os traços mais defini
 
 |**Animação**|**Desenhos**|**Repetição**|**Descrição**|
 |---|---|---|---|
-|Walk|?|Sim|Passos rápidos com os braços sendo arrastados no chão e a cabeça sendo puxada pelo corpo|
-|Run|?|Sim|Saltitando com os braços balançando para frente e para trás|
-|Idle1|?|Sim|Respiração lenta com braços em repouso no chão|
-|Idle2|?|Não|O personagem cai no sono em pé e depois acorda no susto voltando para idle1|
-|Attack|?|Não|Utiliza os dois braços para empurrar/bater. Joga os braço para trás e volta com impulso|
+|Walk|4|Sim|Passos rápidos com os braços sendo arrastados no chão e a cabeça sendo puxada pelo corpo|
+|Jump|?|Não|Agaixa por um tempo antes de pula, e ao cair os braços ficam para cima|
+|Idle1|14|Sim|Respiração lenta com braços em repouso no chão|
+|Idle2|32|Não|O personagem cai no sono em pé e depois acorda no susto voltando para idle1|
+|Attack|8|Não|Utiliza os dois braços para empurrar/bater. Joga os braço para trás e volta com impulso|
 |Damage|?|Não|Contorce com dor para frente mudando de expressão facial| 
 |Die|?|Não|O corpo do personagem some como explosão de fumaça, o capacete cai no chão enquanto as estrelas dos olhos somem|
 

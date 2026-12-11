@@ -60,6 +60,9 @@ O personagem foi pensado com a silhueta mais redonda, com os traços mais defini
   </tr>
 </table>
 
+## SpriteSheet
+ <img src="./SpriteSheet/SpriteSheet_Estrelinha" width="600">
+
 ## Requisitos Técnicos
 
 |Item|Pedido|
